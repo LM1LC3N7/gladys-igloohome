@@ -8,13 +8,13 @@ Describe each change under `## [Unreleased]` as you make it. The Release
 workflow moves that section under the version it ships, and the section becomes
 the notes of the version's GitHub Release.
 
-### Changed
-
-- Trademark notice for igloohome (no logo on the cover: its use needs the written consent of igloocompany)
-
 ## [Unreleased]
 
 ## [0.1.3] - 2026-12-08
+
+### Changed
+
+- Trademark notice for igloohome (no logo on the cover: its use needs the written consent of igloocompany)
 
 ## [0.1.2] - 2026-12-03
 
