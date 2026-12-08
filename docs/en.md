@@ -129,3 +129,5 @@ guards (written right after sending). Never the secret nor the token.
 Logic ported from [igloohome-api](https://github.com/keithle888/igloohome-api)
 (MIT) and from the igloohome integration of Home Assistant (Apache-2.0): see
 `THIRD_PARTY_NOTICES.md`.
+
+igloohome and its logo are trademarks of igloocompany Pte. Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by igloocompany Pte. Ltd.

@@ -51,3 +51,5 @@ Ported from [keithle888/igloohome-api](https://github.com/keithle888/igloohome-a
 ## Licence
 
 [Apache-2.0](LICENSE).
+
+igloohome and its logo are trademarks of igloocompany Pte. Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by igloocompany Pte. Ltd.

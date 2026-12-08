@@ -58,6 +58,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.igloohome.co/legal/terms (Terms of Service, May 01 2021) forbids using any igloocompany/igloohome trademark or logo without igloocompany's express written consent; no logo, notice kept; holder read in the same terms: igloocompany Pte. Ltd. (footer: igloocompany Pte Ltd © 2020-2026).
+
 - **Not a duplicate** (checked 2026-10-22, lot 13 proposal): no igloohome
   service in the Gladys core, none in the store, the forum thread 10385 or on
   GitHub.

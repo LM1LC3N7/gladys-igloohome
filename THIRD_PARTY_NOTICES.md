@@ -54,3 +54,5 @@ SOFTWARE.
   identity of a device, and the fact that igloohome gives no lock state.
 - Licence: Apache License 2.0, the text of the `LICENSE` file shipped with
   this integration (Home Assistant ships no `NOTICE` file).
+
+igloohome and its logo are trademarks of igloocompany Pte. Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by igloocompany Pte. Ltd.

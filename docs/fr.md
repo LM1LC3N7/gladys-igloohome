@@ -140,3 +140,5 @@ aussitôt après l'envoi). Jamais le secret ni le jeton.
 Logique portée de [igloohome-api](https://github.com/keithle888/igloohome-api)
 (MIT) et de l'intégration igloohome de Home Assistant (Apache-2.0) : voir
 `THIRD_PARTY_NOTICES.md`.
+
+igloohome et son logo sont des marques de igloocompany Pte. Ltd. Cette intégration est non officielle, sans lien avec igloocompany Pte. Ltd. ni approuvée par igloocompany Pte. Ltd.
